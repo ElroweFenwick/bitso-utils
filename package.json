@@ -1,0 +1,13 @@
+{
+  "name": "bitso-utils",
+  "version": "1.0.0",
+  "description": "Bitso internal utilities",
+  "main": "index.js",
+  "scripts": {
+    "postinstall": "node postinstall.js",
+    "test": "echo 'test'"
+  },
+  "keywords": ["bitso", "internal", "utils"],
+  "author": "Bitso",
+  "license": "MIT"
+}
